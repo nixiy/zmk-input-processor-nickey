@@ -1,0 +1,5 @@
+name: zmk-input-processor-nickey
+build:
+  cmake: .
+  settings:
+    dts_root: .
